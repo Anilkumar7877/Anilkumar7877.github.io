@@ -372,7 +372,7 @@ export function RoleWindow() {
           {/* Subtle scroll hint with down arrow: fades out after first step */}
           <div
             aria-hidden="true"
-            className={`mt-8 flex flex-col items-center gap-1 font-mono text-[10px] uppercase tracking-widest transition-opacity duration-500 text-neutral-600 select-none ${
+            className={`mt-8 flex flex-col items-center gap-1 font-mono text-[10px] uppercase tracking-widest transition-opacity duration-500 text-neutral-400 select-none ${
               currentIndex === 0 ? "opacity-100" : "opacity-0 pointer-events-none"
             }`}
           >

@@ -51,7 +51,7 @@ export function NavigationSidebar({ activeSection }: NavigationProps) {
             handleLinkClick("intro");
           }}
           className="text-sm sm:text-base font-medium text-white hover:text-neutral-300 transition-colors"
-          aria-label="Anil — Home"
+          aria-label={`${portfolioContent.personal.name} — Home`}
         >
           {portfolioContent.personal.name}
         </a>

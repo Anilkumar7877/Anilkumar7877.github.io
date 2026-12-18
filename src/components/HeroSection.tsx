@@ -59,7 +59,7 @@ export function HeroSection() {
           aria-label="Scroll down to Work section"
           className="group flex flex-col items-center gap-2 text-neutral-600 hover:text-neutral-300 transition-colors"
         >
-          <span className="text-[11px] font-mono uppercase tracking-widest text-neutral-600 group-hover:text-neutral-400 transition-colors">
+          <span className="text-[11px] font-mono uppercase tracking-widest text-neutral-400 group-hover:text-neutral-200 transition-colors">
             Scroll
           </span>
           <svg

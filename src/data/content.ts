@@ -109,8 +109,8 @@ export const portfolioContent: PortfolioData = {
 
   heroByAudience: {
     anyone: {
-      title: "I build the systems behind great products.",
-      subtitle: "B.Tech AI & Data Science @ IIIT Raichur (2027). Obsessed with low-latency APIs, agentic pipelines, and resilient system architectures.",
+      title: "Anil Kumar — Full Stack & Backend Engineer",
+      subtitle: "I study AI and Data Science at IIIT Raichur (Class of 2027). I build low-latency APIs, real-time voice agents and search tools that answer questions about documents.",
       audienceBadge: "General Overview",
       focusSummary: "Highlighting core software engineering breadth, full-stack craftsmanship, and production-tested AI applications.",
     },

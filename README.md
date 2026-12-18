@@ -82,7 +82,7 @@ This repository is optimized out-of-the-box for **Vercel**:
 ## Checking SEO before and after deployment
 
 Set `SITE_URL` in the hosting project's build environment or in `.env.local` for local builds.
-Use an origin like `https://example.com` without a path. The fallback is `https://anilkumar.dev`.
+Use an origin like `https://example.com` without a path. The fallback is `https://anilkumar7877-github-io.vercel.app`.
 Rebuild after changing it. Verify the chosen domain belongs to you before publishing.
 
 1. Before deploying, replace the example URL below with the current live homepage and save the results.
