@@ -1,6 +1,7 @@
 "use client";
 
 import { portfolioContent } from "@/data/content";
+import { TechChip } from "@/components/TechChip";
 
 export function AboutSection() {
   const { about } = portfolioContent;
@@ -30,27 +31,19 @@ export function AboutSection() {
           ))}
 
           {/* Technical Strengths */}
-          <div className="pt-6 border-t border-neutral-900 space-y-4">
+          <div className="pt-6 border-t border-neutral-900 space-y-6">
             <h3 className="font-mono text-xs uppercase tracking-widest text-neutral-400">
               Technical Tooling & Foundations
             </h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div className="space-y-5">
               {about.technicalStrengths.map((group) => (
-                <div
-                  key={group.category}
-                  className="p-4 rounded-lg border border-neutral-800/80 bg-neutral-950/60"
-                >
-                  <span className="font-mono text-xs text-neutral-400 block mb-2 font-medium">
+                <div key={group.category} className="space-y-2">
+                  <span className="font-mono text-xs text-neutral-400 uppercase tracking-widest block font-medium">
                     {group.category}
                   </span>
-                  <div className="flex flex-wrap gap-1.5">
+                  <div className="flex flex-wrap gap-[10px]">
                     {group.skills.map((skill) => (
-                      <span
-                        key={skill}
-                        className="font-mono text-[11px] px-2 py-0.5 rounded bg-neutral-900 text-neutral-400 border border-neutral-800"
-                      >
-                        {skill}
-                      </span>
+                      <TechChip key={skill} name={skill} />
                     ))}
                   </div>
                 </div>

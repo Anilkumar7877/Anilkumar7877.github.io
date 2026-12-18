@@ -52,6 +52,13 @@ body {
   color: #ffffff;
 }
 
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  .fade-pending {
+    opacity: 0;
+    translate: 0 0.75rem;
+  }
+}
+
 /* Subtle fade in keyframe for on-scroll sections */
 @keyframes fadeInSubtle {
   from {

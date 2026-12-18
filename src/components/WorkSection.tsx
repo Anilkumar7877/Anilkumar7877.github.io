@@ -1,6 +1,7 @@
 "use client";
 
 import { portfolioContent } from "@/data/content";
+import { TechChip } from "@/components/TechChip";
 
 export function WorkSection() {
   return (
@@ -90,12 +91,7 @@ export function WorkSection() {
               {/* Tech Tags */}
               <div className="mt-5 flex flex-wrap gap-2">
                 {project.techTags.map((tech) => (
-                  <span
-                    key={tech}
-                    className="font-mono text-[11px] px-2.5 py-1 rounded bg-white/[0.03] text-neutral-400 border border-white/[0.06] backdrop-blur-sm group-hover:border-white/15 transition-colors"
-                  >
-                    {tech}
-                  </span>
+                  <TechChip key={tech} name={tech} variant="small" />
                 ))}
               </div>
             </article>

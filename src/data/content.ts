@@ -332,19 +332,27 @@ export const portfolioContent: PortfolioData = {
     technicalStrengths: [
       {
         category: "Languages",
-        skills: ["C++", "Python", "TypeScript", "JavaScript", "SQL", "Go (Basics)"],
+        skills: ["JavaScript", "TypeScript", "Python", "C++", "Java", "SQL", "Go", "Bash"],
       },
       {
-        category: "Backend & Systems",
-        skills: ["FastAPI", "Node.js", "Express", "RESTful APIs", "WebSockets", "Redis", "PostgreSQL", "Prisma"],
+        category: "Frontend",
+        skills: ["React", "Next.js", "Tailwind CSS", "HTML5", "CSS3"],
       },
       {
-        category: "AI & Data Engineering",
-        skills: ["LangChain", "LangGraph", "ChromaDB", "Groq Whisper/Llama", "Cartesia TTS", "Silero VAD", "RAGAS"],
+        category: "Backend",
+        skills: ["Node.js", "FastAPI", "Express", "Flask", "RESTful APIs", "WebSockets"],
       },
       {
-        category: "DevOps & Cloud",
-        skills: ["Docker", "Kubernetes (EKS)", "Terraform", "AWS (EC2, S3, IAM)", "Jenkins", "Linux/Bash", "Git"],
+        category: "Databases",
+        skills: ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Supabase", "Firebase", "Prisma", "ChromaDB", "SQLite"],
+      },
+      {
+        category: "AI/ML",
+        skills: ["LangChain", "LangGraph", "Groq", "Whisper", "Cartesia TTS", "Silero VAD", "RAGAS", "Vector Search"],
+      },
+      {
+        category: "DevOps/Tools",
+        skills: ["Docker", "Kubernetes", "Terraform", "AWS", "Jenkins", "Git", "GitHub", "Vercel", "Linux", "Prometheus"],
       },
     ],
   },

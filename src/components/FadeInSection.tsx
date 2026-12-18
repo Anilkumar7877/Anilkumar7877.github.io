@@ -17,13 +17,6 @@ export function FadeInSection({ children, className = "", id }: FadeInSectionPro
   const elementRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    // Check if user prefers reduced motion
-    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (prefersReducedMotion) {
-      setIsVisible(true);
-      return;
-    }
-
     const currentElement = elementRef.current;
     if (!currentElement) return;
 
@@ -37,7 +30,7 @@ export function FadeInSection({ children, className = "", id }: FadeInSectionPro
         });
       },
       {
-        threshold: 0.1,
+        threshold: 0,
         rootMargin: "0px 0px -40px 0px",
       }
     );
@@ -54,7 +47,7 @@ export function FadeInSection({ children, className = "", id }: FadeInSectionPro
       id={id}
       ref={elementRef}
       className={`transition-all duration-200 ease-out ${
-        isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-3"
+        isVisible ? "" : "fade-pending"
       } ${className}`}
     >
       {children}

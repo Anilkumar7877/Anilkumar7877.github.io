@@ -77,4 +77,25 @@ This repository is optimized out-of-the-box for **Vercel**:
 3. Framework Preset: **Next.js**.
 4. Build Command: `next build` (or `pnpm build`).
 5. Output Directory: `.next`.
-6. Click **Deploy**!
+6. Set `SITE_URL` to your public origin before deploying, then click **Deploy**.
+
+## Checking SEO before and after deployment
+
+Set `SITE_URL` in the hosting project's build environment or in `.env.local` for local builds.
+Use an origin like `https://example.com` without a path. The fallback is `https://anilkumar.dev`.
+Rebuild after changing it. Verify the chosen domain belongs to you before publishing.
+
+1. Before deploying, replace the example URL below with the current live homepage and save the results.
+2. Run `pnpm build` and `pnpm start`. In another terminal, check the local production server against your intended public address.
+3. After deployment, repeat the live check and compare any failures.
+
+```powershell
+node scripts/check-seo.mjs https://example.com
+node scripts/check-seo.mjs http://localhost:3000 https://example.com
+```
+
+The script checks nine technical and sharing details specific to this portfolio. It exits with a nonzero code if any check fails.
+The original local build passed six checks. It lacked the canonical link, ProfilePage JSON-LD and social preview image.
+
+For an independent audit, run Chrome DevTools Lighthouse on the same URL with the same device settings before and after deployment. Save both reports.
+For search traffic, record the deployment date and compare equal periods in Google Search Console once Google has recrawled the homepage. Track impressions, clicks, click-through rate and average position for the same queries.

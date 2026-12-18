@@ -3,6 +3,7 @@ import { Space_Grotesk, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { portfolioContent } from "@/data/content";
 import { SmoothScroll } from "@/components/SmoothScroll";
+import { description, profile, siteUrl, title } from "./site";
 
 const spaceGrotesk = Space_Grotesk({
   variable: "--font-space-grotesk",
@@ -26,8 +27,10 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: `${portfolioContent.personal.name} — Full Stack & Backend Engineer | AI & Systems`,
-  description: `${portfolioContent.personal.name} is a software engineer (IIIT Raichur '27) specializing in reliable backends, real-time AI agents, distributed systems, and competitive programming (~1825 rating).`,
+  metadataBase: siteUrl,
+  alternates: { canonical: siteUrl },
+  title,
+  description,
   keywords: [
     "Anil",
     "Software Engineer",
@@ -47,15 +50,15 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://anilkumar.dev",
-    title: `${portfolioContent.personal.name} — Software Engineer (AI & Systems)`,
-    description: "Reliable backends, real-time AI agent architectures, and clean systems with great UX.",
+    url: siteUrl,
+    title,
+    description,
     siteName: `${portfolioContent.personal.name} Portfolio`,
   },
   twitter: {
     card: "summary_large_image",
-    title: `${portfolioContent.personal.name} — Software Engineer`,
-    description: "Reliable backends, real-time AI agent architectures, and clean systems with great UX.",
+    title,
+    description,
   },
   robots: {
     index: true,
@@ -67,9 +70,6 @@ export const metadata: Metadata = {
       "max-image-preview": "large",
       "max-snippet": -1,
     },
-  },
-  icons: {
-    icon: "/favicon.ico",
   },
 };
 
@@ -84,6 +84,12 @@ export default function RootLayout({
       className={`${spaceGrotesk.variable} ${jetbrainsMono.variable}`}
     >
       <body className="bg-black text-[#ededed] antialiased selection:bg-neutral-800 selection:text-white min-h-screen">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(profile).replace(/</g, "\\u003c"),
+          }}
+        />
         <SmoothScroll>{children}</SmoothScroll>
       </body>
     </html>
